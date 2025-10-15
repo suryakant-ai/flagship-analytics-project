@@ -1,0 +1,5 @@
+Flagship Analytics & Consulting Project - One Pager
+
+Objective: Deliver data-driven recommendations that optimize revenue, reduce churn, and mitigate credit risk.
+
+Key Deliverables: revenue forecasting, churn prediction, credit risk scoring, executive dashboard, Streamlit demo.

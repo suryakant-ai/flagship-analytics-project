@@ -1,0 +1,3 @@
+Comprehensive Analytics Consulting Project (Flagship)
+- End-to-end analytics engagement: ETL, EDA, predictive models, deployment-ready app and docs.
+- Relevant for roles at BCG X, Citi MRM, JPMorgan analytics teams.
